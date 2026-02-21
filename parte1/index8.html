@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dieta Hormonal Natural – Paso 7</title>
+  <title>Dieta Hormonal Natural – Paso 8</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -51,49 +51,22 @@
       margin-bottom: 18px;
     }
 
-    /* Bonus tag */
-    .bonus-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: linear-gradient(135deg, #fff8e1, #fff3cd);
-      border: 2px solid #f9c915;
-      border-radius: 10px;
-      padding: 6px 14px;
-      font-size: 11.5px;
-      font-weight: 800;
-      color: #8a6000;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-
     h1 {
       font-size: clamp(20px, 5.2vw, 26px);
       font-weight: 700;
       color: #111;
       line-height: 1.4;
-      margin-bottom: 14px;
+      margin-bottom: 22px;
       letter-spacing: -.2px;
     }
 
-    h1 strong { font-weight: 900; }
-    h1 .red   { color: #e63946; font-weight: 800; }
-
-    .subtitle {
-      font-size: 14.5px;
-      color: #444;
-      line-height: 1.65;
-      margin-bottom: 24px;
-    }
-
-    .subtitle strong { font-weight: 800; color: #111; }
+    h1 .green { color: #2aa83a; font-weight: 800; }
 
     /* Image */
     .img-wrap {
       border-radius: 18px;
       overflow: hidden;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       box-shadow:
         0 4px 12px rgba(0,0,0,0.08),
         0 12px 32px rgba(0,0,0,0.10);
@@ -103,54 +76,70 @@
     .img-wrap img {
       width: 100%;
       display: block;
-      aspect-ratio: 5/3;
+      aspect-ratio: 4/3;
       object-fit: cover;
     }
 
-    /* Flame pill over image */
-    .img-pill {
+    /* Overlay ribbon */
+    .img-ribbon {
       position: absolute;
-      bottom: 14px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: rgba(0,0,0,0.55);
-      backdrop-filter: blur(8px);
+      top: 14px;
+      right: -2px;
+      background: #e63946;
       color: #fff;
-      font-size: 12px;
-      font-weight: 700;
+      font-size: 11px;
+      font-weight: 800;
       letter-spacing: 1px;
       text-transform: uppercase;
-      padding: 7px 18px;
-      border-radius: 99px;
-      border: 1px solid rgba(255,255,255,0.2);
-      white-space: nowrap;
+      padding: 6px 16px 6px 14px;
+      border-radius: 4px 0 0 4px;
+      box-shadow: -2px 2px 8px rgba(0,0,0,0.2);
     }
 
-    /* Perks list */
-    .perks {
+    /* Info callout */
+    .callout {
       display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 26px;
+      align-items: flex-start;
+      gap: 12px;
+      background: linear-gradient(135deg, #f0fbf1, #e8f8ea);
+      border: 2px solid #b8edbe;
+      border-radius: 14px;
+      padding: 16px 16px;
+      margin-bottom: 28px;
       text-align: left;
     }
 
-    .perk-item {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      background: #f8fef8;
-      border: 1.5px solid #d4f0d6;
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 13.5px;
-      font-weight: 600;
+    .callout-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+
+    .callout-text {
+      font-size: 14.5px;
       color: #222;
+      line-height: 1.6;
     }
 
-    .perk-icon {
-      font-size: 20px;
-      flex-shrink: 0;
+    .callout-text .green { color: #2aa83a; font-weight: 800; }
+    .callout-text strong { font-weight: 800; }
+
+    /* Bonus chips */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+
+    .chip {
+      background: #f5fef6;
+      border: 1.5px solid #c6edc9;
+      border-radius: 99px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1e7a2a;
+      display: flex;
+      align-items: center;
+      gap: 5px;
     }
 
     /* Button */
@@ -191,41 +180,38 @@
     <div class="top-badge">¡También recibirás!</div>
 
     <h1>
-      Guía de <strong>Estimulantes Naturales</strong> para
-      <span class="red">Aumentar la Libido</span> 🔥
+      <span class="green">Dulces para comer sin culpa</span> y
+      adelgazar 1&nbsp;KG/Semana 👇
     </h1>
-
-    <p class="subtitle">
-      <strong>Aumenta tu libido en pocos días</strong> con alimentos
-      estimulantes 100% naturales.
-    </p>
 
     <!-- Image -->
     <div class="img-wrap">
       <img
-        src="imagem/foto1.webp"
-        alt="Guía de estimulantes naturales para la libido"
+        src="imagem/foto8.webp"
+        alt="Dulces sin culpa – Dieta Hormonal"
       />
+      <div class="img-ribbon">¡Sin culpa!</div>
     </div>
 
-    <!-- Perks -->
-    <div class="perks">
-      <div class="perk-item">
-        <span class="perk-icon">🌿</span>
-        Alimentos naturales que elevan la energía hormonal
-      </div>
-      <div class="perk-item">
-        <span class="perk-icon">⚡</span>
-        Resultados visibles en pocos días
-      </div>
-      <div class="perk-item">
-        <span class="perk-icon">💚</span>
-        100% natural, sin medicamentos
-      </div>
+    <!-- Callout -->
+    <div class="callout">
+      <span class="callout-icon">💚</span>
+      <p class="callout-text">
+        Vas a adelgazar comiendo
+        <span class="green">DULCES DELICIOSOS</span> y sin
+        <strong>Compulsión Alimentaria.</strong>
+      </p>
     </div>
 
-    <a href="/parte8/index.html" class="btn-main">
-      ¡Quiero adelgazar! ✅
+    <!-- Chips -->
+    <div class="chips">
+      <span class="chip">🍓 Sin restricciones extremas</span>
+      <span class="chip">🍫 Dulces que adelgazan</span>
+      <span class="chip">✅ Sin ansiedad por la comida</span>
+    </div>
+
+    <a href="index9.html" class="btn-main">
+      Adelgazar 1 KG por semana ✅
     </a>
 
   </div>
