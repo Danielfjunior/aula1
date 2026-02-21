@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dieta Hormonal Natural – Página de Ventas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(150deg, #edfaf0 0%, #f7f3ee 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 24px 16px 60px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.07), 0 24px 56px rgba(0,0,0,0.06);
+      max-width: 460px;
+      width: 100%;
+      padding: 36px 26px 40px;
+      text-align: center;
+      animation: fadeUp .55s cubic-bezier(.22,.68,0,1.1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .green { color: #2aa83a; }
+    .red   { color: #e63946; }
+
+    .top-badge {
+      display: inline-block;
+      background: #3db54a;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #e0e0e0, transparent);
+      margin: 28px 0;
+    }
+
+    /* HERO */
+    .hero-title {
+      font-size: clamp(20px, 5.2vw, 26px);
+      font-weight: 700;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+    .hero-title .green { font-weight: 900; text-decoration: underline; text-decoration-color: #3db54a; text-underline-offset: 4px; }
+
+    /* PRODUCT IMAGE */
+    .product-img {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.10);
+    }
+    .product-img img { width: 100%; display: block; object-fit: cover; }
+
+    /* ITEMS */
+    .items-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+    .item-row {
+      display: flex; align-items: center; gap: 12px;
+      background: #f8fef9; border: 1.5px solid #d4f0d6;
+      border-radius: 12px; padding: 12px 14px; text-align: left;
+    }
+    .item-row .icon { font-size: 22px; flex-shrink: 0; }
+    .item-row .label { flex: 1; font-size: 13px; font-weight: 700; color: #1a1a1a; }
+    .item-row .price-old { font-size: 12px; font-weight: 800; color: #e63946; text-decoration: line-through; white-space: nowrap; }
+
+    .bonus-label { font-size: 15px; font-weight: 800; color: #111; margin: 16px 0 10px; }
+
+    /* PRICE BLOCK */
+    .price-block {
+      background: linear-gradient(135deg, #f8fef9, #edfaf0);
+      border: 2px solid #b8edbe;
+      border-radius: 18px;
+      padding: 22px 18px 18px;
+      margin: 20px 0;
+      box-shadow: 0 4px 16px rgba(61,181,74,0.10);
+    }
+
+    .price-from {
+      font-size: 16px;
+      font-weight: 700;
+      color: #777;
+      margin-bottom: 6px;
+    }
+
+    .price-from s {
+      color: #e63946;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .price-by {
+      font-size: 13px;
+      font-weight: 600;
+      color: #888;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .price-main {
+      font-size: 56px;
+      font-weight: 900;
+      color: #2aa83a;
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+
+    .price-main sup {
+      font-size: 24px;
+      vertical-align: super;
+      letter-spacing: 0;
+    }
+
+    .price-note {
+      font-size: 12px;
+      color: #888;
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    /* BUTTONS */
+    .btn-main {
+      display: block; width: 100%;
+      background: linear-gradient(135deg, #3db54a, #27963b);
+      color: #fff; font-family: 'Inter', sans-serif;
+      font-size: 15px; font-weight: 800; letter-spacing: 1px;
+      text-transform: uppercase; border: none; border-radius: 14px;
+      padding: 19px; cursor: pointer; margin-bottom: 10px;
+      box-shadow: 0 4px 10px rgba(61,181,74,0.25), 0 10px 28px rgba(61,181,74,0.30);
+      transition: transform .18s ease, box-shadow .18s ease; text-decoration: none;
+    }
+    .btn-main:hover { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(61,181,74,0.30), 0 16px 40px rgba(61,181,74,0.35); }
+    .btn-main:active { transform: translateY(0); }
+
+    /* CHOICE */
+    .choice-block { border-radius: 18px; overflow: hidden; margin: 20px 0; box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .choice-img { width: 100%; display: block; object-fit: cover; }
+    .choice-text { padding: 16px; background: #fff; border: 1.5px solid #e8e8e8; border-top: none; border-radius: 0 0 16px 16px; }
+    .choice-item { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: #222; line-height: 1.55; margin-bottom: 10px; text-align: left; }
+    .choice-item:last-child { margin-bottom: 0; }
+
+    /* NUTRITIONIST */
+    .nutri-photo { width: 100%; border-radius: 16px; overflow: hidden; margin: 16px 0; box-shadow: 0 6px 24px rgba(0,0,0,0.09); }
+    .nutri-photo img { width: 100%; display: block; aspect-ratio: 3/4; object-fit: cover; object-position: top; }
+    .nutri-badge { background: linear-gradient(135deg, #f0fbf1, #e4f7e6); border: 2px solid #b8edbe; border-radius: 14px; padding: 14px 16px; margin-bottom: 18px; }
+    .nutri-badge .name { font-size: 15px; font-weight: 800; color: #1e7a2a; margin-bottom: 4px; }
+    .nutri-badge .role { font-size: 13px; color: #444; line-height: 1.5; }
+
+    .bio-text { font-size: 14px; color: #333; line-height: 1.7; text-align: left; margin-bottom: 14px; }
+    .bio-text strong { font-weight: 800; color: #111; }
+    .bio-text .underline { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* POLAROIDS */
+    .polaroids { display: flex; gap: 12px; justify-content: center; margin: 20px 0; }
+    .polaroid { background: #fff; border-radius: 8px; padding: 8px 8px 28px; box-shadow: 0 4px 16px rgba(0,0,0,0.13); flex: 1; max-width: 48%; position: relative; transform: rotate(-2deg); }
+    .polaroid:nth-child(2) { transform: rotate(2deg); }
+    .polaroid img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 4px; display: block; }
+    .polaroid .pol-label { position: absolute; bottom: 6px; left: 0; right: 0; text-align: center; font-size: 11px; font-weight: 700; color: #555; }
+    .result-tag { background: linear-gradient(135deg, #f0fbf1, #e4f7e6); border: 2px solid #b8edbe; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; font-weight: 700; color: #1e7a2a; display: inline-block; margin: 10px auto 0; }
+
+    /* TESTIMONIAL */
+    .testimonial-card {
+      background: #1a1a2e;
+      border-radius: 18px;
+      padding: 20px 18px;
+      margin: 16px 0;
+      text-align: left;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      position: relative;
+    }
+
+    .test-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .test-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3db54a, #27963b);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(61,181,74,.4);
+    }
+
+    .test-info .test-name {
+      font-size: 14px;
+      font-weight: 800;
+      color: #4ade80;
+    }
+
+    .test-info .test-meta {
+      font-size: 11px;
+      color: #666;
+      font-weight: 600;
+    }
+
+    .test-stars {
+      margin-left: auto;
+      color: #f9c915;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .test-body {
+      font-size: 14px;
+      color: #d8d8d8;
+      line-height: 1.7;
+    }
+
+    .test-body .highlight {
+      color: #4ade80;
+      font-weight: 700;
+    }
+
+    .test-result {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(61,181,74,0.15);
+      border: 1px solid rgba(61,181,74,0.3);
+      border-radius: 99px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #4ade80;
+      margin-top: 12px;
+    }
+
+    /* COMPARE */
+    .compare-wrap { border-radius: 16px; overflow: hidden; margin: 16px 0; border: 2.5px solid #3db54a; box-shadow: 0 4px 16px rgba(0,0,0,0.10); }
+    .compare-labels { display: flex; }
+    .compare-labels span { flex: 1; padding: 8px 0; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #fff; }
+    .compare-labels .before { background: #e63946; }
+    .compare-labels .after  { background: #3db54a; }
+    .compare-wrap img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .compare-footer { background: #3db54a; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; padding: 9px; }
+
+    /* GUARANTEE */
+    .guarantee-box { background: linear-gradient(135deg, #f0fbf1, #e8f7ea); border: 2.5px solid #3db54a; border-radius: 18px; padding: 20px 18px; margin: 20px 0; display: flex; align-items: center; gap: 16px; text-align: left; }
+    .guarantee-badge { flex-shrink: 0; width: 64px; height: 64px; background: #3db54a; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font-size: 10px; font-weight: 800; letter-spacing: .5px; text-align: center; line-height: 1.2; box-shadow: 0 4px 14px rgba(61,181,74,.4); }
+    .guarantee-badge .days { font-size: 22px; font-weight: 900; line-height: 1; }
+    .guarantee-text .title { font-size: 15px; font-weight: 900; color: #111; margin-bottom: 5px; }
+    .guarantee-text p { font-size: 13px; color: #444; line-height: 1.6; }
+
+    /* FAQ */
+    .faq-item { border: 1.5px solid #e8e8e8; border-radius: 14px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .faq-question { width: 100%; background: #fff; border: none; padding: 15px 16px; text-align: left; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 700; color: #111; cursor: pointer; display: flex; align-items: center; gap: 10px; transition: background .2s; }
+    .faq-question:hover { background: #f8fef9; }
+    .faq-num { background: #3db54a; color: #fff; font-size: 11px; font-weight: 800; width: 22px; height: 22px; border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .faq-arrow { margin-left: auto; font-size: 12px; color: #aaa; transition: transform .2s; }
+    .faq-item.open .faq-arrow { transform: rotate(90deg); }
+    .faq-answer { display: none; padding: 12px 16px 16px; font-size: 13.5px; color: #444; line-height: 1.7; text-align: left; background: #fafffe; border-top: 1px solid #f0f0f0; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-answer strong { font-weight: 800; color: #111; }
+    .faq-answer .green { color: #2aa83a; font-weight: 700; }
+
+    /* TRUST / FOOTER */
+    .trust-row { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; margin-top: 16px; padding-top: 16px; border-top: 1px solid #f0f0f0; }
+    .trust-item { font-size: 11px; color: #888; display: flex; align-items: center; gap: 4px; font-weight: 600; }
+    .trust-item::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: #3db54a; flex-shrink: 0; }
+
+    .security-row { font-size: 12px; color: #bbb; margin-top: 18px; line-height: 2; text-align: center; }
+    .security-row .sep { margin: 0 5px; color: #ddd; }
+  </style>
+</head>
+<body>
+<div class="card">
+
+  <!-- HERO -->
+  <div class="top-badge">100% Para Climaterio / Menopausia</div>
+  <h1 class="hero-title">
+    Pierde <span class="green">1 kg por semana</span> con la
+    <span class="green">Dieta Hormonal Natural</span> 👇
+  </h1>
+
+  <div class="product-img">
+    <img src="imagem/foto1.png" alt="Pack Dieta Hormonal Natural" />
+  </div>
+
+  <!-- PRICE -->
+  <div class="price-block">
+    <p class="price-from">De: <s>$549,00</s></p>
+    <p class="price-by">Por solo</p>
+    <p class="price-main"><sup>$</sup>29,90</p>
+    <p class="price-note">🔒 Pago único · Acceso inmediato · Garantía 30 días</p>
+  </div>
+
+  <a href="https://seulinkaqui.com" class="btn-main">¡Quiero eliminar 1 KG por semana! ✅</a>
+
+  <div class="divider"></div>
+
+<!-- WHAT YOU GET -->
+  <div class="items-list">
+    <div class="item-row"><span class="icon">📗</span><span class="label">Protocolo de Desinflamación</span><span class="price-old">$97</span></div>
+    <div class="item-row"><span class="icon">🍏</span><span class="label">Menús de la Dieta Hormonal</span><span class="price-old">$97</span></div>
+    <div class="item-row"><span class="icon">📱</span><span class="label">Soporte con la Nutricionista</span><span class="price-old">$197</span></div>
+  </div>
+
+  <div class="bonus-label">+ todos estos <span class="green" style="font-style:italic;text-decoration:underline">BONOS</span> 👇</div>
+
+  <div class="items-list">
+    <div class="item-row"><span class="icon">🔥</span><span class="label">Guía Estimulantes de la Libido</span><span class="price-old">$97</span></div>
+    <div class="item-row"><span class="icon">🍗</span><span class="label">Recetas de Viandas Deliciosas</span><span class="price-old">$97</span></div>
+    <div class="item-row"><span class="icon">🍫</span><span class="label">Dulces para Comer sin Culpa</span><span class="price-old">$97</span></div>
+    <div class="item-row"><span class="icon">🥪</span><span class="label">+100 Recetas de Meriendas</span><span class="price-old">$97</span></div>
+  </div>
+
+  <!-- CHOICE -->
+  <div class="choice-block">
+    <img class="choice-img" src="imagem/foto2.png" alt="Antes y después" />
+    <div class="choice-text">
+      <div class="choice-item">❌ <span>¿Prefieres seguir sufriendo con el <strong>METABOLISMO MUERTO en la Menopausia</strong> y seguir engordando?</span></div>
+      <div class="choice-item">✅ <span>¿O prefieres perder <strong>1 KG/SEMANA</strong> junto a una <strong>nutricionista especialista</strong> en tu momento?</span></div>
+    </div>
+  </div>
+
+  <div class="product-img">
+    <img src="imagem/foto1.png" alt="Pack Dieta Hormonal Natural" />
+  </div>
+
+  <div class="price-block">
+    <p class="price-from">De: <s>$549,00</s></p>
+    <p class="price-by">Por solo</p>
+    <p class="price-main"><sup>$</sup>29,90</p>
+    <p class="price-note">🔒 Pago único · Acceso inmediato · Garantía 30 días</p>
+  </div>
+
+  <a href="https://seulinkaqui.com" class="btn-main">¡Quiero eliminar 1 KG por semana! ✅</a>
+
+  <div class="divider"></div>
+
+  <!-- NUTRITIONIST -->
+  <p style="font-size:16px;font-weight:700;margin-bottom:4px;">💚 Conoce a tu</p>
+  <p style="font-size:18px;font-weight:900;color:#111;margin-bottom:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#3db54a;">nueva nutricionista 👇 🤩</p>
+
+  <div class="nutri-photo">
+    <img src="imagem/perfil.png" alt="Nutricionista Marina Cardoso" />
+  </div>
+
+  <div class="nutri-badge">
+    <p class="name">💚 Nut. Maria Santoro 💚</p>
+    <p class="role">Especialista en adelgazamiento de mujeres en el Climaterio y la Menopausia</p>
+  </div>
+
+  <p class="bio-text">💚 Hola, me llamo Maria Santoro y en las próximas semanas seré tu nueva nutricionista.</p>
+  <p class="bio-text">😢 Comencé a atender mujeres en la menopausia <strong>observando la lucha de mi propia madre contra la obesidad</strong>. Durante años lo intentó todo, pero <span class="underline">nunca aplicó un protocolo 100% enfocado en la menopausia.</span></p>
+
+  <div class="polaroids">
+    <div class="polaroid">
+      <img src="imagem/foto2.jpg" alt="Antes" />
+      <span class="pol-label">Antes</span>
+    </div>
+    <div class="polaroid">
+      <img src="imagem/foto3.jpg" alt="Después" />
+      <span class="pol-label">Después</span>
+    </div>
+  </div>
+  <div style="text-align:center;margin-bottom:18px;"><span class="result-tag">−12 kg en 3 meses 🎉</span></div>
+  
+   <div class="product-img">
+    <img src="imagem/foto4.png" alt="Pack Dieta Hormonal Natural" />
+  </div>
+
+  <p class="bio-text">👉 Fue entonces cuando me especialicé y creé un <strong>método exclusivo para Reactivar el Metabolismo Muerto</strong> de mujeres en el climaterio y la menopausia <span class="underline">de forma 100% natural.</span></p>
+  <p class="bio-text">👉 Ya ayudé a más de <strong>800 mujeres</strong> a adelgazar sin sufrimiento, sin efecto rebote, y <strong>ahora quiero transformar tu cuerpo también.</strong></p>
+
+  <div class="divider"></div>
+
+  <!-- TESTIMONIAL -->
+  <p style="font-size:15px;font-weight:800;margin-bottom:16px;">💚 Mujeres que <span class="green">ya están transformando</span> su cuerpo 👇</p>
+
+  <div class="testimonial-card">
+    <div class="test-header">
+      <div class="test-avatar">👩</div>
+      <div class="test-info">
+        <p class="test-name">Carmen Rodrígues</p>
+        <p class="test-meta">México · Clienta verificada</p>
+      </div>
+      <div class="test-stars">★★★★★</div>
+    </div>
+    <p class="test-body">
+      Llevaba más de 3 años intentando adelgazar sin ningún resultado. Probé de todo: dietas, pastillas, ejercicio... nada funcionaba. Desde que empecé la <span class="highlight">Dieta Hormonal Natural</span> entendí que el problema eran mis hormonas, no mi fuerza de voluntad. En la primera semana perdí <span class="highlight">2,5 kg</span> y en el primer mes <span class="highlight">¡casi 8 kg!</span> Me siento con más energía, sin ansiedad por la comida y por fin me veo en el espejo y me reconozco. ¡Gracias Marina, cambiaste mi vida!
+    </p>
+    <div class="test-result">🏆 −8 kg en el primer mes</div>
+  </div>
+
+  <div class="testimonial-card" style="margin-top:12px;">
+    <div class="test-header">
+      <div class="test-avatar">👩‍🦳</div>
+      <div class="test-info">
+        <p class="test-name">Rosa Elena Martínez</p>
+        <p class="test-meta">Colombia · Clienta verificada</p>
+      </div>
+      <div class="test-stars">★★★★★</div>
+    </div>
+    <p class="test-body">
+      Tenía mucho miedo de empezar otra dieta y fracasar de nuevo. Pero este método es completamente diferente, <span class="highlight">no pasas hambre</span>, ¡comes rico! Mi esposo fue el primero en notar el cambio y me dijo que me veía increíble. Ya van <span class="highlight">5 semanas y perdí 6 kg</span>. Los sofocos también mejoraron muchísimo. ¡No puedo creerlo!
+    </p>
+    <div class="test-result">🏆 −6 kg en 5 semanas</div>
+  </div>
+ <div class="product-img">
+    <img src="imagem/foto1.png" alt="Pack Dieta Hormonal Natural" />
+  </div>
+  <!-- PRICE -->
+  <div class="price-block" style="margin-top:24px;">
+    <p class="price-from">De: <s>$549,00</s></p>
+    <p class="price-by">Por solo</p>
+    <p class="price-main"><sup>$</sup>29,90</p>
+    <p class="price-note">🔒 Pago único · Acceso inmediato · Garantía 30 días</p>
+  </div>
+
+  <a href="https://seulinkaqui.com" class="btn-main">¡Quiero eliminar 1 KG por semana! ✅</a>
+
+  <p style="font-size:14px;font-weight:800;margin:24px 0 16px;">💚 Todas ellas <span class="green">ADELGAZARON</span> con la Dieta Hormonal 👇 🤩</p>
+
+  <!-- BEFORE/AFTER -->
+  <div class="compare-wrap">
+    <div class="compare-labels">
+      <span class="before">Antes de la dieta hormonal</span>
+      <span class="after">Después de la dieta hormonal</span>
+    </div>
+    <img src="imagem/foto5.png" alt="Resultado" />
+    <div class="compare-footer">Elizete perdió <u>4 KG EN 21 DÍAS</u> con la Dieta Hormonal</div>
+  </div>
+
+ <div class="product-img">
+    <img src="imagem/foto6.png" alt="Pack Dieta Hormonal Natural" />
+  </div> <div class="product-img">
+    <img src="imagem/banner.png" alt="Pack Dieta Hormonal Natural" />
+  </div>
+
+  <a href="https://seulinkaqui.com" class="btn-main">¡Quiero eliminar 1 KG por semana! ✅</a>
+
+  <div class="divider"></div>
+
+  <!-- FAQ - all open by default -->
+  <p style="font-size:17px;font-weight:900;color:#111;margin-bottom:20px;line-height:1.4;">Respuestas que confirman que <span class="green">esta es la mejor decisión de tu vida</span> 👇</p>
+
+  <div class="faq-item open">
+    <button class="faq-question" onclick="toggleFaq(this.parentElement)">
+      <span class="faq-num">1</span>
+      Ya lo intenté todo y nada funcionó, ¿por qué ahora sería diferente?
+      <span class="faq-arrow">›</span>
+    </button>
+    <div class="faq-answer">
+      Porque todo lo que intentaste <strong>no fue creado para mujeres en la menopausia</strong>. Las dietas y ejercicios comunes no resuelven el verdadero problema: <strong>tus hormonas descontroladas bloquean tu metabolismo</strong>.<br><br>
+      La Dieta Hormonal <span class="green">reactiva tu quema de grasa de forma natural</span>, creada exclusivamente para mujeres que ya lo intentaron todo y necesitan un método que realmente funcione.<br><br>
+      💚🔥 ¡Ahora es tu oportunidad! Reactiva tu metabolismo y empieza a adelgazar hoy. 👉 <strong>¡Asegura tu acceso ahora!</strong>
+    </div>
+  </div>
+
+  <div class="faq-item open">
+    <button class="faq-question" onclick="toggleFaq(this.parentElement)">
+      <span class="faq-num">2</span>
+      ¿Cómo voy a recibir mi acceso?
+      <span class="faq-arrow">›</span>
+    </button>
+    <div class="faq-answer">
+      👉 Pocos minutos después de la compra recibirás un correo electrónico con el acceso completo a la <strong>Dieta Hormonal</strong>.<br><br>
+      Todo el material estará disponible de inmediato para que puedas empezar y seguir el paso a paso de forma simple y práctica.<br><br>
+      💚🔥 <span class="green">¡Tu acceso llega en minutos!</span> No pierdas tiempo, empieza ahora. 👉 <strong>¡Asegura tu Dieta Hormonal!</strong>
+    </div>
+  </div>
+
+  <div class="faq-item open">
+    <button class="faq-question" onclick="toggleFaq(this.parentElement)">
+      <span class="faq-num">3</span>
+      Si mi metabolismo murió, ¿cómo puede volver a funcionar?
+      <span class="faq-arrow">›</span>
+    </button>
+    <div class="faq-answer">
+      Tu metabolismo <strong>no murió, solo desaceleró</strong> a causa de la menopausia. Las hormonas desreguladas bloquean la quema de grasa, y la Dieta Hormonal resuelve exactamente eso.<br><br>
+      El protocolo <span class="green">reactiva tu metabolismo de forma natural</span>, equilibrando hormonas como el cortisol, la insulina y el estrógeno. Así tu cuerpo vuelve a quemar grasa sin esfuerzo.<br><br>
+      💚🔥 <span class="green">¡Tu metabolismo puede ser reactivado!</span> Empieza ya y vuelve a quemar grasa. 👉 <strong>¡Asegura la Dieta Hormonal!</strong>
+    </div>
+  </div>
+
+  <div class="faq-item open">
+    <button class="faq-question" onclick="toggleFaq(this.parentElement)">
+      <span class="faq-num">4</span>
+      ¿En cuánto tiempo empiezo a ver resultados?
+      <span class="faq-arrow">›</span>
+    </button>
+    <div class="faq-answer">
+      En los <strong>primeros 7 días</strong>, tu cuerpo ya empieza a desinflamarse, eliminar líquidos y regular las hormonas que bloquean la quema de grasa. Muchas mujeres pierden hasta 3 kg en la primera semana.<br><br>
+      En <strong>30 días</strong>, puedes eliminar hasta <span class="green">5 kg de forma definitiva</span>, sintiéndote más liviana, con más energía y con menos ansiedad por la comida.<br><br>
+      💚🔥 <span class="green">¡Elimina hasta 3 kg en la primera semana y 5 kg en 21 días!</span> 👉 <strong>¡Haz clic y empieza ahora mismo!</strong>
+    </div>
+  </div>
+
+  <div class="faq-item open">
+    <button class="faq-question" onclick="toggleFaq(this.parentElement)">
+      <span class="faq-num">5</span>
+      ¿Y si tengo alguna duda o dificultad durante el proceso?
+      <span class="faq-arrow">›</span>
+    </button>
+    <div class="faq-answer">
+      No estarás sola en esto. Además del protocolo paso a paso, <strong>tendrás acceso a soporte dedicado</strong> para responder todas tus preguntas.<br><br>
+      Nuestro equipo está preparado para aclarar cualquier duda y <span class="green">garantizar que obtengas los mejores resultados</span>.<br><br>
+      💚🔥 <span class="green">¡Soporte garantizado!</span> Empieza ahora con acompañamiento y resultados. 👉 <strong>¡Asegura la Dieta Hormonal!</strong>
+    </div>
+  </div>
+
+  <div class="faq-item open">
+    <button class="faq-question" onclick="toggleFaq(this.parentElement)">
+      <span class="faq-num">6</span>
+      ¿Por qué este programa cuesta tan poco si entrega tanto?
+      <span class="faq-arrow">›</span>
+    </button>
+    <div class="faq-answer">
+      Porque mi objetivo es ayudar al <strong>mayor número posible de mujeres en la menopausia</strong> a recuperar su cuerpo y su autoestima.<br><br>
+      Si este protocolo se vendiera como consultas individuales, la inversión sería de más de <strong>$2.000</strong>, pero quise que fuera accesible para que cualquier mujer pueda aplicarlo y ver resultados.<br><br>
+      💚🔥 Por eso, <span class="green">esta oferta es por tiempo limitado</span> y puede desaparecer en cualquier momento. ¡Haz clic y aprovecha!
+    </div>
+  </div>
+
+  <!-- FINAL CTA -->
+   <div class="product-img">
+    <img src="imagem/foto1.png" alt="Pack Dieta Hormonal Natural" />
+  </div>
+  <div class="price-block" style="margin-top:28px;">
+    <p class="price-from">De: <s>$549,00</s></p>
+    <p class="price-by">Por solo</p>
+    <p class="price-main"><sup>$</sup>29,90</p>
+    <p class="price-note">🔒 Pago único · Acceso inmediato · Garantía 30 días</p>
+  </div>
+
+  <a href="https://seulinkaqui.com" class="btn-main">¡Quiero eliminar 1 KG por semana! ✅</a>
+
+  <!-- FOOTER -->
+  <div class="security-row">
+    🔒 Compra 100% Segura <span class="sep">|</span> Tus datos están protegidos
+    <br>
+    📋 Empresa registrada <span class="sep">|</span> 📄 Datos fiscales verificados
+    <br>
+    ✉️ soporte@dietahormonal.com
+  </div>
+
+  <div class="trust-row">
+    <span class="trust-item">100% Natural</span>
+    <span class="trust-item">Acceso Inmediato</span>
+    <span class="trust-item">Garantía 30 días</span>
+    <span class="trust-item">Soporte Dedicado</span>
+  </div>
+
+</div>
+
+<script>
+  function toggleFaq(el) {
+    el.classList.toggle('open');
+  }
+</script>
+</body>
+</html>

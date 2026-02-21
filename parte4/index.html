@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dieta Hormonal Natural – Paso 4</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(150deg, #edfaf0 0%, #f7f3ee 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 48px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow:
+        0 2px 4px rgba(0,0,0,0.04),
+        0 8px 24px rgba(0,0,0,0.07),
+        0 24px 56px rgba(0,0,0,0.06);
+      max-width: 460px;
+      width: 100%;
+      padding: 40px 28px 40px;
+      text-align: center;
+      animation: fadeUp .55s cubic-bezier(.22,.68,0,1.1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Step indicator */
+    .step-indicator {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+
+    .step-track {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .step-dot {
+      width: 8px; height: 8px;
+      border-radius: 99px;
+      background: #e0e0e0;
+      transition: all .3s;
+    }
+
+    .step-dot.done {
+      background: #3db54a;
+      width: 18px;
+    }
+
+    .step-dot.active {
+      background: #3db54a;
+      width: 26px;
+      box-shadow: 0 0 0 3px rgba(61,181,74,.2);
+    }
+
+    h1 {
+      font-size: clamp(20px, 5.2vw, 26px);
+      font-weight: 700;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 32px;
+      letter-spacing: -.2px;
+    }
+
+    h1 .highlight {
+      color: #2aa83a;
+      font-weight: 800;
+    }
+
+    /* Option buttons */
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff;
+      border: 2px solid #e8e8e8;
+      border-radius: 18px;
+      padding: 17px 18px;
+      cursor: pointer;
+      text-align: left;
+      box-shadow:
+        0 2px 4px rgba(0,0,0,0.04),
+        0 6px 18px rgba(0,0,0,0.07);
+      transition: all .2s ease;
+      width: 100%;
+    }
+
+    .option-btn:hover {
+      border-color: #3db54a;
+      background: #f6fef7;
+      transform: translateY(-3px);
+      box-shadow:
+        0 4px 10px rgba(61,181,74,0.1),
+        0 14px 32px rgba(61,181,74,0.17);
+    }
+
+    .option-btn:active {
+      transform: translateY(0px);
+    }
+
+    .option-btn.selected {
+      border-color: #3db54a;
+      background: #f0fbf1;
+      transform: translateY(-2px);
+      box-shadow:
+        0 4px 10px rgba(61,181,74,0.12),
+        0 14px 32px rgba(61,181,74,0.20);
+    }
+
+    .emoji {
+      font-size: 34px;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+
+    .option-text {
+      flex: 1;
+      font-size: 15px;
+      font-weight: 600;
+      color: #222;
+      line-height: 1.45;
+    }
+
+    .option-text strong {
+      font-weight: 800;
+      color: #111;
+    }
+
+    .chevron {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #f2f2f2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      color: #bbb;
+      font-weight: 700;
+      transition: all .2s;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.07);
+    }
+
+    .option-btn:hover .chevron,
+    .option-btn.selected .chevron {
+      background: #3db54a;
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(61,181,74,.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="step-indicator">
+      <div class="step-track">
+        <div class="step-dot done"></div>
+        <div class="step-dot done"></div>
+        <div class="step-dot done"></div>
+        <div class="step-dot active"></div>
+        <div class="step-dot"></div>
+      </div>
+    </div>
+
+    <h1>
+      ¿Ya seguiste un protocolo de
+      <span class="highlight">adelgazamiento</span>
+      100% enfocado en el
+      climaterio&nbsp;/ menopausia?
+    </h1>
+
+    <div class="options">
+      <button class="option-btn" onclick="selectOption(this)">
+        <span class="emoji">🤯</span>
+        <span class="option-text">
+          <strong>¡NO!</strong> Siempre probé cosas genéricas.
+        </span>
+        <span class="chevron">›</span>
+      </button>
+
+      <button class="option-btn" onclick="selectOption(this)">
+        <span class="emoji">😔</span>
+        <span class="option-text">
+          <strong>¡SÍ!</strong> Pero ninguno tan completo como este.
+        </span>
+        <span class="chevron">›</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    function selectOption(el) {
+      document.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+      el.classList.add('selected');
+      setTimeout(() => { window.location.href = "/parte5/index.html"; }, 400);
+    }
+  </script>
+</body>
+</html>

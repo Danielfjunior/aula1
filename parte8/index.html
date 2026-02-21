@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dieta Hormonal Natural – Paso 8</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(150deg, #edfaf0 0%, #f7f3ee 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 48px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow:
+        0 2px 4px rgba(0,0,0,0.04),
+        0 8px 24px rgba(0,0,0,0.07),
+        0 24px 56px rgba(0,0,0,0.06);
+      max-width: 460px;
+      width: 100%;
+      padding: 36px 28px 36px;
+      text-align: center;
+      animation: fadeUp .55s cubic-bezier(.22,.68,0,1.1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Top badge */
+    .top-badge {
+      display: inline-block;
+      background: #3db54a;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(20px, 5.2vw, 26px);
+      font-weight: 700;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 22px;
+      letter-spacing: -.2px;
+    }
+
+    h1 .green { color: #2aa83a; font-weight: 800; }
+
+    /* Image */
+    .img-wrap {
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 22px;
+      box-shadow:
+        0 4px 12px rgba(0,0,0,0.08),
+        0 12px 32px rgba(0,0,0,0.10);
+      position: relative;
+    }
+
+    .img-wrap img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+    }
+
+    /* Overlay ribbon */
+    .img-ribbon {
+      position: absolute;
+      top: 14px;
+      right: -2px;
+      background: #e63946;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 6px 16px 6px 14px;
+      border-radius: 4px 0 0 4px;
+      box-shadow: -2px 2px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Info callout */
+    .callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: linear-gradient(135deg, #f0fbf1, #e8f8ea);
+      border: 2px solid #b8edbe;
+      border-radius: 14px;
+      padding: 16px 16px;
+      margin-bottom: 28px;
+      text-align: left;
+    }
+
+    .callout-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+
+    .callout-text {
+      font-size: 14.5px;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    .callout-text .green { color: #2aa83a; font-weight: 800; }
+    .callout-text strong { font-weight: 800; }
+
+    /* Bonus chips */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+
+    .chip {
+      background: #f5fef6;
+      border: 1.5px solid #c6edc9;
+      border-radius: 99px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1e7a2a;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Button */
+    .btn-main {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #3db54a, #27963b);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 14px;
+      padding: 18px;
+      cursor: pointer;
+      box-shadow:
+        0 4px 10px rgba(61,181,74,0.25),
+        0 10px 28px rgba(61,181,74,0.30);
+      transition: transform .18s ease, box-shadow .18s ease;
+      text-decoration: none;
+    }
+
+    .btn-main:hover {
+      transform: translateY(-3px);
+      box-shadow:
+        0 6px 14px rgba(61,181,74,0.30),
+        0 16px 40px rgba(61,181,74,0.35);
+    }
+
+    .btn-main:active { transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="top-badge">¡También recibirás!</div>
+
+    <h1>
+      <span class="green">Dulces para comer sin culpa</span> y
+      adelgazar 1&nbsp;KG/Semana 👇
+    </h1>
+
+    <!-- Image -->
+    <div class="img-wrap">
+      <img
+        src="imagem/foto1.webp"
+        alt="Dulces sin culpa – Dieta Hormonal"
+      />
+      <div class="img-ribbon">¡Sin culpa!</div>
+    </div>
+
+    <!-- Callout -->
+    <div class="callout">
+      <span class="callout-icon">💚</span>
+      <p class="callout-text">
+        Vas a adelgazar comiendo
+        <span class="green">DULCES DELICIOSOS</span> y sin
+        <strong>Compulsión Alimentaria.</strong>
+      </p>
+    </div>
+
+    <!-- Chips -->
+    <div class="chips">
+      <span class="chip">🍓 Sin restricciones extremas</span>
+      <span class="chip">🍫 Dulces que adelgazan</span>
+      <span class="chip">✅ Sin ansiedad por la comida</span>
+    </div>
+
+    <a href="/parte9/index.html" class="btn-main">
+      Adelgazar 1 KG por semana ✅
+    </a>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dieta Hormonal Natural – Paso 10</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(150deg, #edfaf0 0%, #f7f3ee 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 48px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow:
+        0 2px 4px rgba(0,0,0,0.04),
+        0 8px 24px rgba(0,0,0,0.07),
+        0 24px 56px rgba(0,0,0,0.06);
+      max-width: 460px;
+      width: 100%;
+      padding: 36px 28px 36px;
+      text-align: center;
+      animation: fadeUp .55s cubic-bezier(.22,.68,0,1.1) both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Title */
+    h1 {
+      font-size: clamp(20px, 5.2vw, 26px);
+      font-weight: 700;
+      color: #111;
+      line-height: 1.4;
+      margin-bottom: 24px;
+      letter-spacing: -.2px;
+    }
+
+    h1 .green { color: #2aa83a; font-weight: 900; }
+
+    /* Section label */
+    .section-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #999;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::before,
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #eee;
+    }
+
+    /* Cards list */
+    .items {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .item-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-align: left;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.05);
+      transition: transform .15s ease;
+    }
+
+    .item-card:hover { transform: translateY(-2px); }
+
+    /* Red variant */
+    .item-card.red {
+      background: #fff5f5;
+      border: 1.5px solid #ffc9c9;
+    }
+
+    /* Green variant */
+    .item-card.green-card {
+      background: #f3fef4;
+      border: 1.5px solid #b8edbe;
+    }
+
+    .item-emoji {
+      font-size: 30px;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+
+    .item-text {
+      font-size: 14px;
+      color: #222;
+      line-height: 1.55;
+    }
+
+    .item-text strong {
+      font-weight: 800;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .item-card.red   .item-text strong { color: #c0392b; }
+    .item-card.green-card .item-text strong { color: #1e7a2a; }
+
+    /* Divider label */
+    .divider-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #3db54a;
+      margin: 18px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .divider-label::before,
+    .divider-label::after {
+      content: '';
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #c6edc9, transparent);
+    }
+
+    /* Button */
+    .btn-main {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #3db54a, #27963b);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 14px;
+      padding: 18px;
+      cursor: pointer;
+      margin-top: 24px;
+      box-shadow:
+        0 4px 10px rgba(61,181,74,0.25),
+        0 10px 28px rgba(61,181,74,0.30);
+      transition: transform .18s ease, box-shadow .18s ease;
+      text-decoration: none;
+    }
+
+    .btn-main:hover {
+      transform: translateY(-3px);
+      box-shadow:
+        0 6px 14px rgba(61,181,74,0.30),
+        0 16px 40px rgba(61,181,74,0.35);
+    }
+
+    .btn-main:active { transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <h1>
+      La <span class="green">Dieta Hormonal</span><br>
+      es para ti si 👇
+    </h1>
+
+    <!-- Problem items -->
+    <div class="items">
+      <div class="item-card red">
+        <span class="item-emoji">😭</span>
+        <div class="item-text">
+          <strong>YA LO INTENTASTE TODO</strong>
+          para adelgazar pero nada funciona, solo engordas con el tiempo.
+        </div>
+      </div>
+
+      <div class="item-card red">
+        <span class="item-emoji">😖</span>
+        <div class="item-text">
+          <strong>ACUMULASTE MUCHA GRASA</strong>
+          en la zona del abdomen, piernas y brazos.
+        </div>
+      </div>
+
+      <div class="item-card red">
+        <span class="item-emoji">😔</span>
+        <div class="item-text">
+          <strong>TE SIENTES DESANIMADA,</strong>
+          cansada, sin fuerzas, sin libido y sin saber qué más hacer.
+        </div>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="divider-label">Y también para ti que quieres 👇</div>
+
+    <!-- Goal items -->
+    <div class="items">
+      <div class="item-card green-card">
+        <span class="item-emoji">🥳</span>
+        <div class="item-text">
+          <strong>ADELGAZAR SIN PASAR HAMBRE</strong>
+          comiendo lo que te gusta.
+        </div>
+      </div>
+
+      <div class="item-card green-card">
+        <span class="item-emoji">🤩</span>
+        <div class="item-text">
+          <strong>ELIMINAR LA BARRIGA</strong>
+          sin matarte en el gimnasio todos los días.
+        </div>
+      </div>
+
+      <div class="item-card green-card">
+        <span class="item-emoji">🥰</span>
+        <div class="item-text">
+          <strong>ALIVIAR LOS SÍNTOMAS</strong>
+          de la menopausia sin gastar fortunas en hormonas.
+        </div>
+      </div>
+    </div>
+
+    <a href="/parte11/index.html" class="btn-main">
+      ¡Quiero adelgazar 1 KG/semana! ✅
+    </a>
+
+  </div>
+</body>
+</html>
